@@ -42,5 +42,20 @@
       "meta.json": "0c084d4c58781a431b1762411ef844c92c21c90d7eda3ab2f98dd847a2aa84e1",
       "model_type.json": "5b465788f822f762b7934530f041d200f286cc7343b599469f02ff6eac2d151e"
     }
+  },
+  {
+    "release": "model-2026-12",
+    "month": "2026-12",
+    "trained_from": "2024-03-01",
+    "trained_through": "2026-11-29",
+    "training_rows": 48192,
+    "exported_at": "2026-11-30T22:44:20Z",
+    "sha256": {
+      "booster_p10.txt": "5cdeb09ca80ddcd9be3d692e90fcc13fba20514e65d3ba2eea1526c839bc35a0",
+      "booster_p50.txt": "c0c1034336206a23608ff1cffbe77e1a7cd36e6c3ea8a4a675fe68fc7acfe74c",
+      "booster_p90.txt": "4193251e94411d3f12bc495c0c4f87e13ef0eef8a53d7dcbee31631fd39d46ac",
+      "meta.json": "61894612f535f4682b45be50593946aa88dedf73d2f8296cde04d86cc14ff92f",
+      "model_type.json": "5b465788f822f762b7934530f041d200f286cc7343b599469f02ff6eac2d151e"
+    }
   }
 ]

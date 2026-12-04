@@ -17,7 +17,7 @@ The model is refitted at the first forecast of each month on every delivery day 
 
 ## Running totals
 
-- Days forecast: 66 (2026-09-25 to 2026-12-04)
+- Days forecast: 67 (2026-09-25 to 2026-12-05)
 - Days settled against actual prices: 65
 - P10–P90 coverage: 85.0% of 3,122 half-hours (nominal 80%)
 - MAE of the P50: £24.52/MWh
@@ -35,4 +35,4 @@ The model is refitted at the first forecast of each month on every delivery day 
 
 Open any file in `forecasts/` and look at its history: the commit that added it predates the delivery day in its name. `created_at` inside the file is when it was computed, and `cutoff_utc` is the 09:00 UK information cutoff the features respect.
 
-_Updated 2026-12-03 11:44 UTC._
+_Updated 2026-12-04 18:08 UTC._

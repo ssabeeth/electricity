@@ -17,17 +17,17 @@ The model is refitted at the first forecast of each month on every delivery day 
 
 ## Running totals
 
-- Days forecast: 68 (2026-09-25 to 2026-12-06)
-- Days settled against actual prices: 66
-- P10–P90 coverage: 84.7% of 3,170 half-hours (nominal 80%)
-- MAE of the P50: £24.82/MWh
-- Pinball-loss skill against the seasonal-naive baseline: 48.0%
+- Days forecast: 69 (2026-09-25 to 2026-12-07)
+- Days settled against actual prices: 67
+- P10–P90 coverage: 84.2% of 3,218 half-hours (nominal 80%)
+- MAE of the P50: £24.77/MWh
+- Pinball-loss skill against the seasonal-naive baseline: 47.7%
 
 | Battery strategy (1 MW / 2 MWh) | Net £ | Share of perfect foresight |
 |---|---|---|
-| Scheduled on the LightGBM forecast | £8,447.43 | 78.2% |
-| Scheduled on the seasonal-naive forecast | £6,162.02 | 57.0% |
-| Perfect foresight (upper bound) | £10,805.22 | — |
+| Scheduled on the LightGBM forecast | £8,541.23 | 78.3% |
+| Scheduled on the seasonal-naive forecast | £6,184.12 | 56.7% |
+| Perfect foresight (upper bound) | £10,908.61 | — |
 
 `snapshot/` holds the walk-forward backtest and battery simulation from release v1.0, which the dashboard shows beside this record. It is not part of the live record and is not scored here.
 
@@ -35,4 +35,4 @@ The model is refitted at the first forecast of each month on every delivery day 
 
 Open any file in `forecasts/` and look at its history: the commit that added it predates the delivery day in its name. `created_at` inside the file is when it was computed, and `cutoff_utc` is the 09:00 UK information cutoff the features respect.
 
-_Updated 2026-12-05 18:10 UTC._
+_Updated 2026-12-06 18:00 UTC._
